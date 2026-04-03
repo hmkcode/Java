@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" output="target/classes" path="src/main/java">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/barcodes/7.1.9/barcodes-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/kernel/7.1.9/kernel-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/io/7.1.9/io-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/org/slf4j/slf4j-api/1.7.13/slf4j-api-1.7.13.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/font-asian/7.1.9/font-asian-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/forms/7.1.9/forms-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/layout/7.1.9/layout-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/hyph/7.1.9/hyph-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/pdfa/7.1.9/pdfa-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/sign/7.1.9/sign-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/styled-xml-parser/7.1.9/styled-xml-parser-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/svg/7.1.9/svg-7.1.9.jar"/>
+	<classpathentry kind="var" path="M2_REPO/com/itextpdf/html2pdf/2.1.6/html2pdf-2.1.6.jar"/>
+	<classpathentry excluding="**" kind="src" output="target/classes" path="src/main/resources">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" output="target/test-classes" path="src/test/java">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="**" kind="src" output="target/test-classes" path="src/test/resources">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.m2e.MAVEN2_CLASSPATH_CONTAINER">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="target/generated-sources/annotations">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="ignore_optional_problems" value="true"/>
+			<attribute name="m2e-apt" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" output="target/test-classes" path="target/generated-test-sources/test-annotations">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="ignore_optional_problems" value="true"/>
+			<attribute name="m2e-apt" value="true"/>
+			<attribute name="test" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="output" path="target/classes"/>
+</classpath>
